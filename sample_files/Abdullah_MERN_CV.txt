@@ -1,0 +1,63 @@
+Abdullah Muhammad Javed
+
+Garden West , Karachi Pakistan
+92301-2566411 | abdullah7dev.0@gmail.com
+
+Summary
+
+Full-stack Software Engineer with expertise in the MERN stack (MongoDB, Express.js, React.js, Node.js),
+TypeScript, and Next.js, complemented by proficiency in AI-driven solutions and WebAssembly. Developed
+impactful projects including an AI-powered resume builder and a user-friendly e-commerce platform,
+demonstrating a strong ability to solve modern problems using cutting-edge technologies. Passionate about
+creating efficient, scalable web applications and eager to contribute to innovative software development teams
+Education
+
+SMIT (Saylani Mass IT Training)
+
+MERN Stack Developer
+GIAIC ( Governor Initiative for Artificial Intelligence)
+
+Agentic AI
+D.J Sindh Govt Science college
+
+Intermediate
+
+2025
+2025
+2026
+
+Skills
+
+Node js, Express Js ,Mongodb, Redis , firebase ,Sanity
+JavaScript, Typescript, React Js , Next Js
+Tailwind Css , Shadcn UI , Material Ui ,Sass
+Git ,Github , Docker, CI/CD AWS
+Problem-solving, Team Collaboration, Time Management
+Projects
+
+BlueeBerry An Ecommerce Web
+
+Url: https://blueeberry.vercel.app
+Engineered a comprehensive e-commerce platform using Next.js for server-side rendering, Sanity as the
+headless CMS for dynamic content management, and Clerk for secure user authentication. The platform
+provides a seamless shopping experience with efficient product management and user-friendly interfaces.
+Resume Builder
+
+Url: https://resumemaker-abdullah.vercel.app
+Developed an AI-powered resume-building platform utilizing JavaScript to assist job seekers in crafting
+professional resumes efficiently. The platform offers a variety of HR-approved templates, real-time feedback,
+and smart suggestions to optimize resumes for Applicant Tracking Systems (ATS).
+Smart Marksheet
+
+Url: https://smart-marksheet-je3e.vercel.app
+Developed a digital result-sharing platform that offers graphical representations of academic performance and
+AI-based improvement suggestions. ExamInsights allows students to visualize their exam results through
+intuitive charts, receive personalized insights, and track their progress over time with detailed reports.
+ShareBook
+
+Url: https://blog-share-book.vercel.app
+Created a post-sharing platform leveraging React.js for a dynamic user interface and Tailwind CSS for
+responsive design. ShareBook enables users to share and discover content effortlessly, fostering an interactive
+community with a focus on user engagement and accessibility.
+
+

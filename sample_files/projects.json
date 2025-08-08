@@ -1,0 +1,23 @@
+
+[
+    {
+        "name": "BlueeBerry An Ecommerce Web",
+        "url": "https://blueeberry.vercel.app",
+        "description": "Engineered a comprehensive e-commerce platform using Next.js for server-side rendering, Sanity as the headless CMS for dynamic content management, and Clerk for secure user authentication. The platform provides a seamless shopping experience with efficient product management and user-friendly interfaces."
+    },
+    {
+        "name": "Resume Builder",
+        "url": "https://resumemaker-abdullah.vercel.app",
+        "description": "Developed an AI-powered resume-building platform utilizing JavaScript to assist job seekers in crafting professional resumes efficiently. The platform offers a variety of HR-approved templates, real-time feedback, and smart suggestions to optimize resumes for Applicant Tracking Systems (ATS)."
+    },
+    {
+        "name": "Smart Marksheet",
+        "url": "https://smart-marksheet-je3e.vercel.app",
+        "description": "Developed a digital result-sharing platform that offers graphical representations of academic performance and AI-based improvement suggestions. ExamInsights allows students to visualize their exam results through intuitive charts, receive personalized insights, and track their progress over time with detailed reports."
+    },
+    {
+        "name": "ShareBook",
+        "url": "https://blog-share-book.vercel.app",
+        "description": "Created a post-sharing platform leveraging React.js for a dynamic user interface and Tailwind CSS for responsive design. ShareBook enables users to share and discover content effortlessly, fostering an interactive community with a focus on user engagement and accessibility."
+    }
+]
