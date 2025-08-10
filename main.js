@@ -30,10 +30,10 @@ async function main() {
         modelSettings:{maxTurns:20}
       });
 
-      // let message = 'Read the files and list them.';
-      // console.log(`Running: ${message}`);
-      // let result = await runner.run(agent, message);
-      // console.log(result.finalOutput);
+      let message = 'Read the files and list them.';
+      console.log(`Running: ${message}`);
+      let result = await runner.run(agent, message);
+      console.log(result.finalOutput);
 
       // message = 'What is my #1 favorite book?';
       // console.log(`\nRunning: ${message}\n`);
@@ -86,6 +86,31 @@ async function main() {
       // let result = await runner.run(agent, message);
       // console.log(result.finalOutput);
 
+      //  message = 'In your allowed directory Create new folder where ever you can with name "todo" and then create complete todo application with three different files todo.html , todo.css , todo.js ';
+      // console.log(`\nRunning: ${message}\n`);
+      //  result = await runner.run(agent, message);
+      // console.log(result.finalOutput);
+
+      //  message = 'In your allowed directory Edit file where ever you can with name "dummy.json" and then add large dummy messy json dataset , so i can perform sorting and other large operations on it .provide me operations also';
+      // console.log(`\nRunning: ${message}\n`);
+      //  result = await runner.run(agent, message);
+      // console.log(result.finalOutput);
+
+      //  message = 'In your allowed directory Find file where ever you can with name "dummy.json" and then provide me categories of items , and number of items from each category and their ids ';
+      // console.log(`\nRunning: ${message}\n`);
+      //  result = await runner.run(agent, message);
+      // console.log(result.finalOutput);
+
+      //  message = 'In your allowed directory Find file where ever you can with name "dummy.json" and then provide me categories of items , and number of items from each category and their ids , in such form : [{name:category Name,details:{itemsQuantity:number of item with that category,ids:[id]}}]';
+      // console.log(`\nRunning: ${message}\n`);
+      //  result = await runner.run(agent, message);
+      // console.log(result.finalOutput);
+
+      //  message = 'In your allowed directory Find folder where ever you can with name "todo" and review files in that folder and find out reason why my todo application not working properly,as expected and then resolve that error and making my toda application work properly';
+      // console.log(`\nRunning: ${message}\n`);
+      //  result = await runner.run(agent, message);
+      // console.log(result.finalOutput);
+
 
   } finally {
     await mcpServer.close();
@@ -96,3 +121,4 @@ main().catch((err) => {
   console.error("error:" , err);
   process.exit(1);
 });
+// Can't perform CMD operations , delete files , read pdf , excel 

@@ -1,0 +1,116 @@
+
+[
+  {
+    "id": "a1",
+    "name": "Item A",
+    "value": 150,
+    "category": "Electronics",
+    "details": {
+      "weight": 2.5,
+      "color": "red",
+      "dimensions": { "length": 10, "width": 5, "height": 2 }
+    },
+    "tags": ["new", "sale", "popular"],
+    "reviews": [
+      {"user": "user1", "rating": 4, "comment": "Good product"},
+      {"user": "user3", "rating": 5, "comment": "Excellent!"}
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Item C",
+    "value": 75,
+    "category": "Books",
+    "details": {
+      "weight": 0.8,
+      "author": "Author X",
+      "pages": 300
+    },
+    "tags": ["fiction", "bestseller"],
+    "reviews": [
+      {"user": "user2", "rating": 3, "comment": "Average"},
+      {"user": "user1", "rating": 4, "comment": "Interesting read"}
+    ]
+  },
+  {
+    "id": "b2",
+    "name": "Item B",
+    "value": 200,
+    "category": "Home Goods",
+    "details": {
+      "material": "wood",
+      "assembly_required": true
+    },
+    "tags": ["discount"],
+    "reviews": [
+      {"user": "user4", "rating": 5, "comment": "Very happy with this"},
+      {"user": "user2", "rating": 4, "comment": "Looks good"}
+    ]
+  },
+  {
+    "id": "d4",
+    "name": "Item D",
+    "value": 50,
+    "category": "Electronics",
+    "details": {
+      "weight": 0.5,
+      "brand": "TechCo"
+    },
+    "tags": ["clearance"],
+    "reviews": []
+  },
+  {
+    "id": "e5",
+    "name": "Item E",
+    "value": 120,
+    "category": "Apparel",
+    "details": {
+      "size": "M",
+      "color": "blue"
+    },
+    "tags": ["new arrival"],
+    "reviews": [
+      {"user": "user1", "rating": 5, "comment": "Perfect fit!"}
+    ]
+  },
+  {
+    "id": "f6",
+    "name": "Item F",
+    "value": 90,
+    "category": "Books",
+    "details": {
+      "author": "Author Y",
+      "genre": "fantasy"
+    },
+    "tags": ["new"],
+    "reviews": [
+      {"user": "user5", "rating": 4, "comment": "Engaging story"}
+    ]
+  },
+  {
+    "id": "g7",
+    "name": "Item G",
+    "value": 300,
+    "category": "Electronics",
+    "details": {
+      "warranty_years": 1,
+      "power_supply": "included"
+    },
+    "tags": ["premium"],
+    "reviews": [
+      {"user": "user6", "rating": 5, "comment": "High quality"},
+      {"user": "user3", "rating": 4, "comment": "Worth the price"}
+    ]
+  },
+  {
+    "id": "h8",
+    "name": "Item H",
+    "value": 60,
+    "category": "Home Goods",
+    "details": {
+      "assembly_required": false
+    },
+    "tags": [],
+    "reviews": []
+  }
+]
